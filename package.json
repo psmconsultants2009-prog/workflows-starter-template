@@ -50,6 +50,7 @@
 		"dev": "vite",
 		"lint": "eslint .",
 		"preview": "npm run build && vite preview",
+		"pretest": "npm run build",
 		"test": "vitest run"
 	},
 	"type": "module"
